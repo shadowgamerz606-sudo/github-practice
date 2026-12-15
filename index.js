@@ -3,7 +3,7 @@ const _ = require('lodash');
 
 // Highest scores first.
 function topScores(scores, n = 3) {
-  return scores.toSorted((a, b) => b - a).slice(0, n);
+  return [...scores].sort((a, b) => b - a).slice(0, n);
 }
 
 function average(nums) {
